@@ -33,9 +33,6 @@ __pycache__/
 *.py[cod]
 solr/*.py
 
-# Untracked lockfile
-Gemfile.lock
-
 # Secret keys and certs
 *.key
 *.pem
