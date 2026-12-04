@@ -8,3 +8,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Keep Dependabot Security Updates (CVE alerts/PRs) active on Gemfile.lock,
+    # while disabling non-security major/minor version-bump PRs and pinning to Rails 8.0:
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: "rails"
+        versions: [">= 8.1.a"]
+      - dependency-name: "json"
+        versions: [">= 3.0.a"]
