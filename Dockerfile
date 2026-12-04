@@ -10,7 +10,7 @@ RUN npm install -g yarn@2.4.3
 
 WORKDIR /app
 
-COPY Gemfile .
+COPY Gemfile Gemfile.lock ./
 
 RUN bundle install
 
