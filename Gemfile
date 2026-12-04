@@ -65,5 +65,5 @@ gem 'racecar', '~> 2.8'
 gem 'redis', '~> 5.0'
 gem 'redlock'
 gem 'rsolr'
-gem 'sidekiq', '~> 7.0'
+gem 'sidekiq', '~> 8.1'
 gem 'whenever', require: false # Work around https://github.com/javan/whenever/issues/831
