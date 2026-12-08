@@ -35,7 +35,7 @@
       <str name="q.alt">*:*</str>
 
       <!-- keep your tuning -->
-      <str name="mm">2&lt;-1 5&lt;-2 6&lt;90%</str>
+      <str name="mm">3&lt;-1 5&lt;-2 6&lt;90%</str>
       <int name="qs">1</int>
       <int name="ps">2</int>
       <float name="tie">0.01</float>

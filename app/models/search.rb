@@ -70,6 +70,7 @@ class Search
   def highlight_request_params
     {
       fq: highlight_filters,
+      mm: '3<-1 5<-2 6<90%',
       qs: 0,
       rows: rows,
       start: start,
